@@ -1,0 +1,7 @@
+path: C:\Users\KRISHNA SAI\Downloads\Exraction\Exraction\dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: label
